@@ -1,14 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<nav class="navbar"> ...same navbar... </nav>
+
+<div class="container">
 <form onsubmit="return validate()">
 <input id="u" placeholder="Username">
 <input id="p" type="password" placeholder="Password">
 <button>Login</button>
 </form>
+</div>
 
 <script>
 function validate(){
 if(!u.value || !p.value){
 alert("Fill all fields"); return false;
 }
-alert("Login Successful"); return true;
+alert("Login Success");
+return true;
 }
 </script>
+
+</body>
+</html>
