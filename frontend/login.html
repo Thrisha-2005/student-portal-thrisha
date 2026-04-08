@@ -1,0 +1,14 @@
+<form onsubmit="return validate()">
+<input id="u" placeholder="Username">
+<input id="p" type="password" placeholder="Password">
+<button>Login</button>
+</form>
+
+<script>
+function validate(){
+if(!u.value || !p.value){
+alert("Fill all fields"); return false;
+}
+alert("Login Successful"); return true;
+}
+</script>

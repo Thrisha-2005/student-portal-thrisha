@@ -1,0 +1,14 @@
+{
+  "name": "student-service-portal",
+  "version": "1.0.0",
+  "description": "Student Service Portal Backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "your-name",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.22.1"
+  }
+}
